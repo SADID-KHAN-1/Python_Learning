@@ -1,0 +1,2 @@
+#factorial (in all like loop recursion statement)
+#print all elements in a list(loop statement function recursion)

@@ -1,0 +1,13 @@
+1.print function
+2.comments
+3.variable
+4.data types                                  1-6 in print.py
+5.new line and tab space
+6.type function
+7.operators .in                               2.py
+8.type casting and conversion .               3.py
+9.user input                                 .4.py
+10.string and its function.                   5.py
+11.conditional statement (if,elif,else)  .    6.py
+12.list and its function                      7.py
+13.

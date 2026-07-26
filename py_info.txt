@@ -1,0 +1,56 @@
+**Python has 7 main categories of operators: Arithmetic, Assignment, Comparison, Logical, Bitwise, Identity, and Membership.** These operators are the building blocks for performing calculations, comparisons, and controlling program flow in Python.  [Codecademy](https://www.codecademy.com/resources/docs/python/operators)  
+
+---
+
+
+| **Operator Type** | **Examples** | **Purpose** |
+|--------------------------------|-------------|-------------|
+| **Arithmetic** | `+`, `-`, `*`, `/`, `//`, `%`, `**` | Perform mathematical operations |
+| **Assignment** | `=`, `+=`, `-=`, `*=`, `/=`, `//=`, `%=` | Assign values and update variables |
+| **Comparison** | `==`, `!=`, `<`, `>`, `<=`, `>=` | Compare values, return Boolean results |
+| **Logical** | `and`, `or`, `not` | Combine multiple conditions |
+| **Bitwise** | `&`, `|`, `^`, `~`, `<<`, `>>` | Operate at the binary level |
+| **Identity** | `is`, `is not` | Check if two variables reference the same object |
+| **Membership** | `in`, `not in` | Test if a value exists in a sequence |
+
+---
+
+## 📘 Quick Examples
+
+- **Arithmetic:**  
+  ```python
+  x = 10; y = 3
+  print(x + y)   # 13
+  print(x // y)  # 3 (floor division)
+  ```
+
+- **Comparison:**  
+  ```python
+  print(5 > 3)   # True
+  print(5 == 3)  # False
+  ```
+
+- **Logical:**  
+  ```python
+  age = 20
+  has_ticket = True
+  print(age >= 18 and has_ticket)  # True
+  ```
+
+- **Membership:**  
+  ```python
+  fruits = ["apple", "banana"]
+  print("apple" in fruits)  # True
+  ```
+
+---
+
+## ⚠️ Key Notes & Risks
+- **`is` vs `==`:** `is` checks object identity, while `==` checks value equality.  
+- **Division:** `/` always returns float, while `//` returns integer (floor division).  
+- **Bitwise operators:** Mostly used in low-level programming (flags, binary protocols).  
+- **Walrus operator (`:=`):** Introduced in Python 3.8 for assignment inside expressions.  [pythontutorial.org](https://pythontutorial.org/fundamentals/python-operators/)  
+
+---
+
+Would you like me to give you **real-world examples** for each operator type (like shopping cart totals, login checks, etc.), or a **practice exercise** to test your understanding?
